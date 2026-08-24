@@ -1,32 +1,3 @@
----
-license: llama3
-base_model: GoToCompany/llama3-8b-cpt-sahabatai-v1-instruct
-library_name: peft
-pipeline_tag: text-generation
-language:
-  - id
-  - jv
-  - su
-datasets:
-  - fairleap-ai/fairleap-driver-chat-sft-43k
-tags:
-  - base_model:adapter:GoToCompany/llama3-8b-cpt-sahabatai-v1-instruct
-  - lora
-  - qlora
-  - sft
-  - transformers
-  - trl
-  - unsloth
-  - conversational
-  - tool-use
-  - indonesian
-  - javanese
-  - sundanese
-  - gig-economy
-  - ride-hailing
-  - fairleap
----
-
 <p align="center">
   <img src="assets/logo.png"/>
   <h1 align="center">Fairleap v1 CLM Sahabat-AI 8B Adapter</h1>
